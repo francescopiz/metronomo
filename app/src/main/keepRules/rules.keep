@@ -1,0 +1,10 @@
+# Keep JNI entrypoints and listener callback invoked from libmetronomo.so
+-keepclassmembers class com.example.metronomo.audio.NativeMetronome {
+    native <methods>;
+}
+-keep interface com.example.metronomo.audio.NativeMetronome$BeatListener {
+    public void onBeat(int);
+}
+-keepclassmembers class * implements com.example.metronomo.audio.NativeMetronome$BeatListener {
+    public void onBeat(int);
+}

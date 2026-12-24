@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Metronomo</string>
+    <string name="bpm_unit">BPM · tocca per inserire</string>
+    <string name="status_idle">IN PAUSA</string>
+    <string name="status_playing">ATTIVO</string>
+    <string name="label_sound">Suono</string>
+    <string name="label_meter">Accento</string>
+    <string name="sound_click">Click</string>
+    <string name="sound_wood">Wood</string>
+    <string name="sound_sine">Tono</string>
+    <string name="meter_none">No acc.</string>
+    <string name="meter_2_4">2/4</string>
+    <string name="meter_3_4">3/4</string>
+    <string name="meter_4_4">4/4</string>
+    <string name="meter_6_8">6/8</string>
+    <string name="btn_minus_5">-5</string>
+    <string name="btn_minus_1">-1</string>
+    <string name="btn_plus_1">+1</string>
+    <string name="btn_plus_5">+5</string>
+    <string name="btn_tap">TAP</string>
+    <string name="btn_start">AVVIA</string>
+    <string name="btn_stop">STOP</string>
+    <string name="dialog_bpm_title">Imposta BPM</string>
+    <string name="dialog_bpm_range">1 – 400 BPM</string>
+    <string name="dialog_ok">Conferma</string>
+    <string name="dialog_cancel">Annulla</string>
+    <string name="dialog_bpm_error">Inserisci un valore tra 1 e 400</string>
+    <string name="notif_channel_name">Riproduzione Metronomo</string>
+    <string name="notif_channel_desc">Controlli attivi durante la riproduzione del metronomo</string>
+    <string name="notif_action_minus">-1</string>
+    <string name="notif_action_pause">Pausa</string>
+    <string name="notif_action_play">Avvia</string>
+    <string name="notif_action_plus">+1</string>
+    <string name="notif_action_close">Chiudi</string>
+    <string name="notif_paused_prefix">In pausa</string>
+</resources>
